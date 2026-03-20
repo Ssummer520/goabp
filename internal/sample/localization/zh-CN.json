@@ -1,0 +1,26 @@
+{
+  "App": {
+    "Welcome": "欢迎使用 GoABP 框架"
+  },
+  "Error": {
+    "Internal": "发生了一个内部错误",
+    "Validation": "验证失败",
+    "Unauthorized": "未授权",
+    "Forbidden": "权限不足",
+    "NotFound": "资源未找到",
+    "EntityNotFound": "指定的实体不存在"
+  },
+  "Todo": {
+    "Created": "待办事项已创建",
+    "Updated": "待办事项已更新",
+    "Deleted": "待办事项已删除",
+    "ListTitle": "待办列表"
+  },
+  "Validation": {
+    "Required": "{0} 是必填字段",
+    "MinLength": "{0} 长度不能少于 {1} 个字符",
+    "MaxLength": "{0} 长度不能超过 {1} 个字符",
+    "Email": "请输入有效的邮箱地址",
+    "Range": "{0} 必须在 {1} 和 {2} 之间"
+  }
+}

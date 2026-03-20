@@ -1,0 +1,26 @@
+{
+  "App": {
+    "Welcome": "Welcome to GoABP Framework"
+  },
+  "Error": {
+    "Internal": "An internal error occurred",
+    "Validation": "Validation failed",
+    "Unauthorized": "Unauthorized",
+    "Forbidden": "Forbidden",
+    "NotFound": "Resource not found",
+    "EntityNotFound": "The specified entity does not exist"
+  },
+  "Todo": {
+    "Created": "Todo item created",
+    "Updated": "Todo item updated",
+    "Deleted": "Todo item deleted",
+    "ListTitle": "Todo List"
+  },
+  "Validation": {
+    "Required": "{0} is required",
+    "MinLength": "{0} must be at least {1} characters",
+    "MaxLength": "{0} must be at most {1} characters",
+    "Email": "Please enter a valid email address",
+    "Range": "{0} must be between {1} and {2}"
+  }
+}
